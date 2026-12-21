@@ -4,7 +4,7 @@ type L<T> = Record<Lang, T>;
 export const PROFILE = {
   name: 'Ramiro Mauer',
   source: 'https://github.com/ramiro-mauer1/portfolio',
-  role: 'AI Product Engineer',
+  role: 'AI Automation Engineer',
   location: 'Buenos Aires, Argentina',
   email: 'mauerramiro@gmail.com',
   whatsapp: 'https://wa.me/5491134181150',
@@ -56,6 +56,17 @@ export const PROJECTS: L<Project[]> = {
       caseStudy: '#plinth',
     },
     {
+      id: 'misalud',
+      title: 'MiSalud',
+      tagline: 'Bóveda médica para pacientes y su médico.',
+      year: '2026',
+      role: 'Diseño y desarrollo',
+      metric: { value: '1 médico y 12 pacientes', label: 'la adoptaron para tener todos los estudios ordenados y al alcance del médico.' },
+      summary: 'La hice para una amiga que necesitaba tener sus estudios médicos en un solo lugar. Después la adoptaron un médico y 12 de sus pacientes.',
+      points: ['PWA que funciona sin conexión para guardar y consultar estudios en PDF.'],
+      tech: ['React', 'TypeScript', 'Vite', 'IndexedDB', 'PWA'],
+    },
+    {
       id: 'focus-quest',
       title: 'Focus Quest',
       tagline: 'Productividad con mecánicas de juego de rol, pensada para personas con TDAH.',
@@ -65,6 +76,7 @@ export const PROJECTS: L<Project[]> = {
       points: [
         'Salida JSON estructurada de Gemini para pasar de texto libre a misiones accionables.',
         'Protocolo diario de hábitos con recompensas por habilidad.',
+        'Lo presenté en OpenAI Astra Commons 2026.',
       ],
       tech: ['Next.js', 'TypeScript', 'Gemini API', 'Framer Motion', 'PWA'],
       shots: [{ src: '/shots/focusquest-inicio.webp', alt: 'Focus Quest: niveles, habilidades y campo para volcar pendientes' }],
@@ -105,6 +117,17 @@ export const PROJECTS: L<Project[]> = {
       caseStudy: '#plinth',
     },
     {
+      id: 'misalud',
+      title: 'MiSalud',
+      tagline: 'A medical vault for patients and their doctor.',
+      year: '2026',
+      role: 'Design and development',
+      metric: { value: '1 doctor and 12 patients', label: 'adopted it to keep every medical study organized and within the doctor’s reach.' },
+      summary: 'I built it for a friend who needed her medical studies in one place. A doctor and 12 of his patients then adopted it.',
+      points: ['Offline-capable PWA to store and review medical studies in PDF.'],
+      tech: ['React', 'TypeScript', 'Vite', 'IndexedDB', 'PWA'],
+    },
+    {
       id: 'focus-quest',
       title: 'Focus Quest',
       tagline: 'Productivity with role-playing game mechanics, designed for people with ADHD.',
@@ -114,6 +137,7 @@ export const PROJECTS: L<Project[]> = {
       points: [
         'Structured JSON output from Gemini to go from free text to actionable quests.',
         'Daily habit protocol with rewards per skill.',
+        'I presented it at OpenAI Astra Commons 2026.',
       ],
       tech: ['Next.js', 'TypeScript', 'Gemini API', 'Framer Motion', 'PWA'],
       shots: [{ src: '/shots/focusquest-inicio.webp', alt: 'Focus Quest: levels, skills, and a field to dump your to-dos' }],

@@ -1,6 +1,6 @@
 # Portfolio · Ramiro Mauer
 
-Sitio personal de Ramiro Mauer, AI Product Engineer en Buenos Aires.
+Sitio personal de Ramiro Mauer, AI Automation Engineer en Buenos Aires.
 **En vivo:** https://portafolio-ramiro-mauer.vercel.app · [versión en inglés](https://portafolio-ramiro-mauer.vercel.app/?lang=en)
 
 ![Vista previa del portfolio](public/og-es.jpg)

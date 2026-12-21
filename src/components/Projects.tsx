@@ -109,6 +109,12 @@ export function Projects() {
                     className="w-full max-h-72 object-cover object-top rounded-2xl border border-white/10" />
                 </button>
               )}
+              {p.metric && (
+                <div className="rounded-2xl bg-[#061615] border border-[rgba(216,178,110,0.18)] px-4 py-3">
+                  <div className="text-lg font-extrabold tracking-tight text-[#d8b26e]">{p.metric.value}</div>
+                  <div className="text-sm text-[#94a3b8] mt-0.5">{p.metric.label}</div>
+                </div>
+              )}
               <p className="text-sm text-[#94a3b8] leading-relaxed">{p.summary}</p>
               <ul className="space-y-2">
                 {p.points.map((pt) => (
