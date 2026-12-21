@@ -214,7 +214,7 @@ export const PLINTH_CASE: L<{ title: string; subtitle: string; facts: { label: s
     subtitle: 'Cómo pasé de una herramienta para limpiar fotos a la app de trabajo de un asesor inmobiliario.',
     facts: [
       { label: 'Rol', value: 'Fundador y único desarrollador' },
-      { label: 'Período', value: 'Sept. 2026 – hoy' },
+      { label: 'Período', value: 'Ene. 2026 – hoy' },
       { label: 'Plataforma', value: 'PWA, mobile-first' },
       { label: 'Resultado', value: '6 captaciones en 40 min el primer día' },
     ],
@@ -270,7 +270,7 @@ export const PLINTH_CASE: L<{ title: string; subtitle: string; facts: { label: s
     subtitle: "How a photo-cleaning tool became a real estate agent's work app.",
     facts: [
       { label: 'Role', value: 'Founder and sole developer' },
-      { label: 'Period', value: 'Sep 2026 – present' },
+      { label: 'Period', value: 'Jan 2026 – present' },
       { label: 'Platform', value: 'PWA, mobile-first' },
       { label: 'Result', value: '6 listings in 40 min on day one' },
     ],
