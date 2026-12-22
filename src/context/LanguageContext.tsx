@@ -23,7 +23,7 @@ export const translations = {
     about: {
       title: 'Sobre mí',
       p1: 'Soy Ramiro Mauer, AI Automation Engineer en Buenos Aires. Me siento con quien tiene el problema, entiendo su proceso, lo automatizo con IA y lo pongo en producción, desde la interfaz hasta la base de datos.',
-      p2: 'Aprendo just in time: cuando algo técnico me frena, lo resuelvo y queda sumado a lo que sé hacer. Busco un equipo donde llevar la IA a procesos reales que la gente use todos los días.',
+      p2: 'Programo desde fines de 2022 y aprendo just in time: cuando algo técnico me frena, lo resuelvo y queda sumado a lo que sé hacer. Busco un equipo donde llevar la IA a procesos reales que la gente use todos los días.',
     },
     contact: { title: 'Hablemos', subtitle: 'Estoy abierto a puestos de automatización con IA, AI engineering y desarrollo full stack, remotos o híbridos en Buenos Aires.', copy: 'Copiar mail', copied: 'Copiado' },
     toast: { emailCopied: 'Mail copiado' },
@@ -61,7 +61,7 @@ export const translations = {
     about: {
       title: 'About me',
       p1: "I'm Ramiro Mauer, an AI Automation Engineer in Buenos Aires. I sit down with the people who have the problem, learn their process, automate it with AI, and ship it to production, from the interface to the database.",
-      p2: 'I learn just in time: when something technical blocks me, I solve it and it becomes part of what I can do. I am looking for a team where I can bring AI into real processes that people use every day.',
+      p2: 'I have been programming since late 2022 and I learn just in time: when something technical blocks me, I solve it and it becomes part of what I can do. I am looking for a team where I can bring AI into real processes that people use every day.',
     },
     contact: { title: "Let's talk", subtitle: 'I am open to AI automation, AI engineering, and full-stack roles, remote or hybrid in Buenos Aires.', copy: 'Copy email', copied: 'Copied' },
     toast: { emailCopied: 'Email copied' },
